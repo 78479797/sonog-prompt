@@ -41,7 +41,12 @@ my-prompt-reverse/
 
 ## 多设备同步与安装指南
 
-### 在 Windows（PowerShell）上安装 / 更新
+### 方式 A：Windows 纯小白一键安装（免装 Git）
+1. 点击仓库右上角绿色 **`<> Code`** → **`Download ZIP`** 下载并解压。
+2. 直接双击文件夹里的 **`点我一键安装.bat`** 即可自动安装完成（详见同目录的 `使用说明（先看我）.txt`）。
+
+### 方式 B：命令行安装与跨设备同步（推荐）
+**Windows（PowerShell）**：
 ```powershell
 git clone https://github.com/78479797/sonog-prompt.git
 cd sonog-prompt
@@ -50,7 +55,7 @@ cd sonog-prompt
 # .\scripts\sync-skill.ps1 -Targets antigravity,codex,claude
 ```
 
-### 在 macOS / Linux 上安装 / 更新
+**macOS / Linux**：
 ```bash
 git clone https://github.com/78479797/sonog-prompt.git
 cd sonog-prompt
